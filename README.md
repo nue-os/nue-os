@@ -17,15 +17,15 @@
 
 <h3>☁️ Experience</h3>
 <ul>
-  <li>CMC 19th Web, Revenue-generating App Launching Club. (2026.05 - 2026.08)</li>
-  <li>Ureca SW Academy 2nd Front-end, LG U+. (2025.01 - 2025.08)</li>
-  <li>Diglab Challenge Hackerthon Grand Prize 🏆, Jeju RIS. (2024.12)</li>
-  <li>Boost Camp Web/Mobile 9th Challenge, Naver Connect. (2024.07 - 2024.08)
-  <li>Financial information protection Intern, Korea Fiscal Information Service. (2024.06 - 2024.07)</li>
-  <li>Fast campus 7th Programmer Projectship Front-end. (2024.04 - 2024.06)</li>
-  <li>2024 Open Source Academy Contribution Experience, NIPA. (2024.04 - 2024.05)</li>
-  <li>LikeLion 10th at Kookmin Univ. (2022.03 - 2023.02)</li>
-  <li>Software QA Test Intern, RaonSecure. (2022.02 - 2022.07)</li>
+  <li>CMC 19기 Web, 수익형 앱 창출 동아리 (2026.05 - 2026.08)</li>
+  <li>LG U+ 유레카 SW 아카데미 2기 Front-end (2025.01 - 2025.08)</li>
+  <li>디지랩 챌린지 해커톤 대상 🏆, Jeju RIS. (2024.12)</li>
+  <li>부스트캠프 Web/Mobile 9기 챌린지 과정 수료 (2024.07 - 2024.08)
+  <li>한국재정정보원 재정정보보호팀 인턴 (2024.06 - 2024.07)</li>
+  <li>패스트캠퍼스 7기 프로젝트십 Front-end 개발 (2024.04 - 2024.06)</li>
+  <li>2024 오픈소스 아카데미 컨트리뷰션(체험형) (2024.04 - 2024.05)</li>
+  <li>국민대학교 멋쟁이사자처럼 10기 (2022.03 - 2023.02)</li>
+  <li>라온시큐어 보안 소프트웨어 QA 인턴 (2022.02 - 2022.07)</li>
 </ul>
 
 <br/>
